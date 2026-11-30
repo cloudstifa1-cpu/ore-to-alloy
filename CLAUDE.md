@@ -1,4 +1,4 @@
-# Ore to Alloy — Blueprint
+# Ore to Alloy — rules and map for Claude
 
 Read this first in any new chat. Update the "Done" and "Next" lists at the end of every work session.
 
